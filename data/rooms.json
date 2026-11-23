@@ -80,27 +80,9 @@
     "ctaMessage": "Hi! I'd like to enquire about the Non-AC Twin Room at Royal's Inn. Please share availability."
   },
   {
-    "id": "hostel-bed",
-    "category": "Hostel",
-    "name": "Hostel Dormitory Bed",
-    "pricePerNight": 2999,
-    "priceUnit": "per month",
-    "maxGuests": 1,
-    "beds": 1,
-    "description": "Affordable dormitory-style accommodation in our hostel wing. Bunk beds in a shared room with secure lockers — perfect for solo backpackers and budget travellers.",
-    "amenities": ["Bunk Bed", "Personal Locker", "Shared Bathroom", "Free Wi-Fi", "Ceiling Fan", "Common Area Access"],
-    "images": [
-      "/images/rooms/Royal_H5.jpeg",
-      "/images/rooms/Royal_H3.jpeg",
-      "/images/rooms/Royal_H4.jpeg",
-      "/images/rooms/Royal_H2.jpeg"
-    ],
-    "ctaMessage": "Hi! I'd like to book a hostel bed at Royal's Inn. Please share availability and dorm details."
-  },
-  {
     "id": "hostel-private",
     "category": "Hostel",
-    "name": "Hostel Private Room",
+    "name": "Hostel Room",
     "pricePerNight": 2999,
     "priceUnit": "per month",
     "maxGuests": 2,

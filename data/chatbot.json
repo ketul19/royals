@@ -13,15 +13,15 @@
   "rules": [
     {
       "keywords": ["room", "rooms", "ac room", "non-ac", "nonac", "deluxe", "suite", "accommodation", "stay", "book", "booking", "reserve", "reservation"],
-      "response": "We offer AC Deluxe Rooms (₹1,800/night), AC Twin Rooms (₹2,200/night), AC Suites (₹3,200/night), and Non-AC rooms from ₹900/night. All rooms include free Wi-Fi, hot water, and LED TV. 🏨 Want to book? Tap WhatsApp above for instant confirmation!"
+      "response": "We offer AC Deluxe Rooms (₹1200/night), AC Twin Rooms (₹1200/night), AC Suites (₹1200/night), and Non-AC rooms from ₹999/night. All rooms include free Wi-Fi, Attached washroom, fan/Ac. 🏨 Want to book? Tap WhatsApp above for instant confirmation!"
     },
     {
       "keywords": ["hostel", "dormitory", "dorm", "bunk", "backpacker", "budget", "cheap"],
-      "response": "Our Hostel wing has Dormitory Beds from ₹350/bed and Private Hostel Rooms from ₹650. All include free Wi-Fi, secure lockers, and access to our common social area. 🎒 Perfect for solo travellers!"
+      "response": "Our Hostel wing has Dormitory Beds from ₹2999/Month and Private Hostel Rooms. All include free Wi-Fi and access to our common social area. 🎒 Perfect for solo travellers!"
     },
     {
       "keywords": ["food", "dining", "restaurant", "menu", "eat", "breakfast", "lunch", "dinner", "meal", "table", "thali", "dosa", "dal"],
-      "response": "Our restaurant 'The Table' serves Punjabi, Gujarati, South Indian, and Chinese cuisine. Highlights: Gujarati Thali (₹220), Masala Dosa (₹140), Butter Chicken (₹260), Dal Makhani (₹180). 🍛 All freshly prepared!"
+      "response": "Our restaurant 'The Table' serves Punjabi, Gujarati, South Indian, and Chinese cuisine. Highlights: Gujarati Thali, Masala Dosa, Butter Chicken , Dal Makhani. 🍛 All freshly prepared!"
     },
     {
       "keywords": ["event", "events", "wedding", "birthday", "party", "celebration", "function", "hall", "occasion", "reception", "banquet"],
@@ -29,11 +29,11 @@
     },
     {
       "keywords": ["amenity", "amenities", "facilities", "wifi", "wi-fi", "parking", "hot water", "tv", "locker"],
-      "response": "Our amenities include: Free High-Speed Wi-Fi 📶, 24/7 Hot Water, LED TVs, Room Service, Personal Lockers (hostel), Common Lounge, and on-site Dining. Need anything specific? Chat with us on WhatsApp!"
+      "response": "Our amenities include: Free High-Speed Wi-Fi 📶,  Room Service, Personal Lockers (hostel) and on-site Dining. Need anything specific? Chat with us on WhatsApp!"
     },
     {
       "keywords": ["location", "address", "where", "directions", "map", "navsari", "how to reach", "reach", "dgvcl"],
-      "response": "We're located at: Eru Aat Road, opp. DGVCL office, Eru Char Rasta, Navsari, Gujarat 396450. 📍 Easy to find, close to the city centre. Get directions on Google Maps via our Contact page!"
+      "response": "We're located at: Eru Aat Road, opp. DGVCL office, Eru Char Rasta, Navsari, Gujarat 396450. 📍 Easy to find, close to the GEB Eru. Get directions on Google Maps via our Contact page!"
     },
     {
       "keywords": ["contact", "phone", "number", "call", "whatsapp", "reach us", "talk"],
@@ -41,7 +41,7 @@
     },
     {
       "keywords": ["price", "prices", "pricing", "cost", "rate", "rates", "tariff", "charge", "fee", "how much"],
-      "response": "Room rates: AC Deluxe ₹1,800 · AC Twin ₹2,200 · AC Suite ₹3,200 · Non-AC Standard ₹900 · Hostel Bed ₹350. Prices may vary by season. 💰 WhatsApp us for current availability and special offers!"
+      "response": "Room rates: AC Deluxe ₹1200 · AC Twin ₹1200 · AC Suite ₹1200 · Non-AC Standard ₹999 · Hostel Bed ₹2999. Prices may vary by season. 💰 WhatsApp us for current availability and special offers!"
     },
     {
       "keywords": ["checkin", "check in", "check-in", "checkout", "check out", "check-out", "timing", "time"],

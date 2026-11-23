@@ -30,7 +30,7 @@
         "id": "surroundings",
         "name": "Surroundings",
         "images": [
-          { "src": "/images/gallery/spaces/R0.png", "alt": "Navsari city view from Royal's Inn", "caption": "" },
+          { "src": "/images/gallery/spaces/R0.png", "alt": "Navsari city view from Royal's Inn", "caption": "C" },
           { "src": "/images/gallery/spaces/R2.png", "alt": "Nearby Navsari landmarks and streets", "caption": "" },
           { "src": "/images/gallery/spaces/R1.png", "alt": "Nearby Navsari landmarks and streets", "caption": "" },
           { "src": "/images/gallery/spaces/R3.AVIF", "alt": "Nearby Navsari landmarks and streets", "caption": "" },
